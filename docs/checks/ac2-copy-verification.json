@@ -1,0 +1,154 @@
+{
+  "source_version_id": "a60a1576-5575-471b-bf62-998cb94b3b58",
+  "source_item_count": 3,
+  "copied_version_id": "f822d6da-9ba7-45d2-94b3-91c467a6fbe1",
+  "copied_item_count": 3,
+  "response_copied_item_count": 3,
+  "rows_identical": true,
+  "source_rows": [
+    {
+      "priority": 1,
+      "rule_code": "membership_fee_std",
+      "rule": {
+        "rule_code": "membership_fee_std",
+        "product_category": "membership",
+        "commission_type": "tiered_percentage",
+        "settlement_cycle": "monthly",
+        "min_order_amount_cents": 100000,
+        "max_commission_cents": 5000000,
+        "tiers": [
+          {
+            "threshold_cents": 0,
+            "rate_bp": 300
+          },
+          {
+            "threshold_cents": 5000000,
+            "rate_bp": 500
+          }
+        ],
+        "applicable_role_codes": [
+          "sales_rep"
+        ],
+        "effective_quarter": "2026-Q1"
+      }
+    },
+    {
+      "priority": 20,
+      "rule_code": "venue_rental_std",
+      "rule": {
+        "rule_code": "venue_rental_std",
+        "product_category": "venue_rental",
+        "commission_type": "percentage",
+        "settlement_cycle": "monthly",
+        "min_order_amount_cents": 100000,
+        "max_commission_cents": 5000000,
+        "tiers": [
+          {
+            "threshold_cents": 0,
+            "rate_bp": 200
+          }
+        ],
+        "applicable_role_codes": [
+          "sales_rep"
+        ],
+        "effective_quarter": "2026-Q1"
+      }
+    },
+    {
+      "priority": 30,
+      "rule_code": "event_service_std",
+      "rule": {
+        "rule_code": "event_service_std",
+        "product_category": "event_service",
+        "commission_type": "fixed_amount",
+        "settlement_cycle": "monthly",
+        "min_order_amount_cents": 100000,
+        "max_commission_cents": 5000000,
+        "tiers": [
+          {
+            "threshold_cents": 0,
+            "rate_bp": 0,
+            "fixed_amount_cents": 20000
+          }
+        ],
+        "applicable_role_codes": [
+          "sales_rep"
+        ],
+        "effective_quarter": "2026-Q1"
+      }
+    }
+  ],
+  "copied_rows": [
+    {
+      "priority": 1,
+      "rule_code": "membership_fee_std",
+      "rule": {
+        "rule_code": "membership_fee_std",
+        "product_category": "membership",
+        "commission_type": "tiered_percentage",
+        "settlement_cycle": "monthly",
+        "min_order_amount_cents": 100000,
+        "max_commission_cents": 5000000,
+        "tiers": [
+          {
+            "threshold_cents": 0,
+            "rate_bp": 300
+          },
+          {
+            "threshold_cents": 5000000,
+            "rate_bp": 500
+          }
+        ],
+        "applicable_role_codes": [
+          "sales_rep"
+        ],
+        "effective_quarter": "2026-Q1"
+      }
+    },
+    {
+      "priority": 20,
+      "rule_code": "venue_rental_std",
+      "rule": {
+        "rule_code": "venue_rental_std",
+        "product_category": "venue_rental",
+        "commission_type": "percentage",
+        "settlement_cycle": "monthly",
+        "min_order_amount_cents": 100000,
+        "max_commission_cents": 5000000,
+        "tiers": [
+          {
+            "threshold_cents": 0,
+            "rate_bp": 200
+          }
+        ],
+        "applicable_role_codes": [
+          "sales_rep"
+        ],
+        "effective_quarter": "2026-Q1"
+      }
+    },
+    {
+      "priority": 30,
+      "rule_code": "event_service_std",
+      "rule": {
+        "rule_code": "event_service_std",
+        "product_category": "event_service",
+        "commission_type": "fixed_amount",
+        "settlement_cycle": "monthly",
+        "min_order_amount_cents": 100000,
+        "max_commission_cents": 5000000,
+        "tiers": [
+          {
+            "threshold_cents": 0,
+            "rate_bp": 0,
+            "fixed_amount_cents": 20000
+          }
+        ],
+        "applicable_role_codes": [
+          "sales_rep"
+        ],
+        "effective_quarter": "2026-Q1"
+      }
+    }
+  ]
+}

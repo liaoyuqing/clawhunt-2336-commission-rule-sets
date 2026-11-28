@@ -1,0 +1,10 @@
+server smoke test
+port: ephemeral (chosen per run, not fixed)
+GET /healthz -> 200 (expected 200) OK
+GET /openapi.json -> 200 (expected 200) OK
+GET /docs -> 200 (expected 200) OK
+GET /static/swagger/swagger-ui-bundle.js -> 200 (expected 200) OK
+GET /api/admin/commission/rule-sets -> 200 (expected 200) | rule_sets=1 active_version_no=1 OK
+GET /api/admin/commission/rule-sets -> 401 (expected 401) OK
+GET /api/admin/commission/versions/00000000-0000-0000-0000-000000000000 -> 404 (expected 404) body={"error":{"code":"VERSION_NOT_FOUND","message":"rule set version not found","details":[]}}
+failures: 0

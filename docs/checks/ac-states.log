@@ -1,0 +1,25 @@
+AC|item|expected|actual|evidence
+AC1|version status before the write|active|active|docs/checks/ac1-active-version-409.json
+AC1|POST /versions/{vid}/items on an active version|409|409|docs/checks/ac1-active-version-409.json
+AC1|error.code|VERSION_NOT_EDITABLE|VERSION_NOT_EDITABLE|docs/checks/ac1-active-version-409.json
+AC1|error.context.allowed_statuses|["draft"]|["draft"]|docs/checks/ac1-active-version-409.json
+AC1|PATCH /items/{iid} on an active version|409|409|docs/checks/ac1-active-version-409.json
+AC1|DELETE /items/{iid} on an active version|409|409|docs/checks/ac1-active-version-409.json
+AC1|POST /versions/{vid}/items/reorder on an active version|409|409|docs/checks/ac1-active-version-409.json
+AC2|copy response status|201|201|docs/checks/ac2-copy-verification.json
+AC2|source row count|3|3|docs/checks/ac2-copy-verification.json
+AC2|copied row count|3|3|docs/checks/ac2-copy-verification.json
+AC2|priority + rule_code + rule body identical|true|true|docs/checks/ac2-copy-verification.json
+AC2|copied_from_version_id echoed|a60a1576-5575-471b-bf62-998cb94b3b58|a60a1576-5575-471b-bf62-998cb94b3b58|docs/checks/ac2-copy-verification.json
+AC3|POST /rule-sets/{id}/versions while a draft is open|409|409|docs/checks/ac3-second-draft-409.json
+AC3|error.code|VERSION_OPEN_EXISTS|VERSION_OPEN_EXISTS|docs/checks/ac3-second-draft-409.json
+AC3|error.context.open_version_id|f822d6da-9ba7-45d2-94b3-91c467a6fbe1|f822d6da-9ba7-45d2-94b3-91c467a6fbe1|docs/checks/ac3-second-draft-409.json
+AC3|same 409 when the second request also copies|409|409|docs/checks/ac3-second-draft-409.json
+AC3|AC1 code != AC3 code|VERSION_NOT_EDITABLE != VERSION_OPEN_EXISTS|VERSION_NOT_EDITABLE != VERSION_OPEN_EXISTS|docs/checks/ac3-second-draft-409.json
+AC4|status for an invalid rule row|422|422|docs/checks/ac4-field-paths.json
+AC4|missing required field is named|$.rule.product_category|$.rule.product_category|docs/checks/ac4-field-paths.json
+AC4|out of range tier is named with its index|$.rule.tiers[1].rate_bp|$.rule.tiers[1].rate_bp|docs/checks/ac4-field-paths.json
+AC4|every detail carries a message|all non empty|true|docs/checks/ac4-field-paths.json
+CTRL|valid rule row on a draft|201|201|docs/checks/negative-control.json
+CTRL|invalid rule row on the same draft|422|422|docs/checks/ac4-field-paths.json
+API|documented routes|13|13|docs/checks/route-table.log

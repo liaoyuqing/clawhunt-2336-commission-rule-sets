@@ -1,0 +1,35 @@
+{
+  "purpose": "prove the 422/409 assertions are not vacuous: the same route accepts a valid body",
+  "request": {
+    "path": "/api/admin/commission/versions/f822d6da-9ba7-45d2-94b3-91c467a6fbe1/items"
+  },
+  "response": {
+    "status_code": 201,
+    "body": {
+      "id": "122b51b1-e1b6-4aae-a4cf-16f38eccb930",
+      "version_id": "f822d6da-9ba7-45d2-94b3-91c467a6fbe1",
+      "priority": 31,
+      "rule_code": "consulting_retainer_std",
+      "rule": {
+        "rule_code": "consulting_retainer_std",
+        "product_category": "consulting",
+        "commission_type": "percentage",
+        "settlement_cycle": "monthly",
+        "min_order_amount_cents": 100000,
+        "max_commission_cents": 5000000,
+        "tiers": [
+          {
+            "threshold_cents": 0,
+            "rate_bp": 650
+          }
+        ],
+        "applicable_role_codes": [
+          "sales_rep"
+        ],
+        "effective_quarter": "2026-Q1"
+      },
+      "created_at": "2026-11-28T12:54:34",
+      "updated_at": "2026-11-28T12:54:34"
+    }
+  }
+}

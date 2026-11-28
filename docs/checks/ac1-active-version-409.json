@@ -1,0 +1,25 @@
+{
+  "version_status_before_request": "active",
+  "request": {
+    "method": "POST",
+    "path": "/api/admin/commission/versions/a60a1576-5575-471b-bf62-998cb94b3b58/items"
+  },
+  "response": {
+    "status_code": 409,
+    "body": {
+      "error": {
+        "code": "VERSION_NOT_EDITABLE",
+        "message": "rule rows can only be changed on a draft version; version 1 is active",
+        "details": [],
+        "context": {
+          "version_id": "a60a1576-5575-471b-bf62-998cb94b3b58",
+          "version_no": 1,
+          "status": "active",
+          "allowed_statuses": [
+            "draft"
+          ]
+        }
+      }
+    }
+  }
+}

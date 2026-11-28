@@ -1,0 +1,50 @@
+{
+  "submitted_rule": {
+    "rule_code": "membership_fee_std",
+    "commission_type": "tiered_percentage",
+    "settlement_cycle": "monthly",
+    "min_order_amount_cents": 100000,
+    "max_commission_cents": 5000000,
+    "tiers": [
+      {
+        "threshold_cents": 0,
+        "rate_bp": 300
+      },
+      {
+        "threshold_cents": 5000000,
+        "rate_bp": 12000
+      }
+    ],
+    "applicable_role_codes": [
+      "sales_rep"
+    ],
+    "effective_quarter": "2026-Q1"
+  },
+  "response": {
+    "status_code": 422,
+    "body": {
+      "error": {
+        "code": "RULE_ITEM_VALIDATION_FAILED",
+        "message": "rule row failed JSON Schema validation",
+        "details": [
+          {
+            "path": "$.rule.product_category",
+            "message": "required property is missing",
+            "kind": "json_schema",
+            "schema_path": "$.required"
+          },
+          {
+            "path": "$.rule.tiers[1].rate_bp",
+            "message": "12000 is greater than the maximum of 10000",
+            "kind": "json_schema",
+            "schema_path": "$.properties.tiers.items.properties.rate_bp.maximum"
+          }
+        ]
+      },
+      "field_paths": [
+        "$.rule.product_category",
+        "$.rule.tiers[1].rate_bp"
+      ]
+    }
+  }
+}

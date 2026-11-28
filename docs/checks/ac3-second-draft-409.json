@@ -1,0 +1,38 @@
+{
+  "open_version_id": "f822d6da-9ba7-45d2-94b3-91c467a6fbe1",
+  "open_version_status": "draft",
+  "plain_attempt": {
+    "status_code": 409,
+    "body": {
+      "error": {
+        "code": "VERSION_OPEN_EXISTS",
+        "message": "rule set already has a version waiting to be finished (version 2, draft)",
+        "details": [],
+        "context": {
+          "rule_set_id": "57a30510-d1d8-4b49-af3b-a8ea522b4618",
+          "open_version_id": "f822d6da-9ba7-45d2-94b3-91c467a6fbe1",
+          "open_version_no": 2,
+          "open_version_status": "draft",
+          "hint": "finish or discard the open version before creating a new draft"
+        }
+      }
+    }
+  },
+  "copy_attempt": {
+    "status_code": 409,
+    "body": {
+      "error": {
+        "code": "VERSION_OPEN_EXISTS",
+        "message": "rule set already has a version waiting to be finished (version 2, draft)",
+        "details": [],
+        "context": {
+          "rule_set_id": "57a30510-d1d8-4b49-af3b-a8ea522b4618",
+          "open_version_id": "f822d6da-9ba7-45d2-94b3-91c467a6fbe1",
+          "open_version_no": 2,
+          "open_version_status": "draft",
+          "hint": "finish or discard the open version before creating a new draft"
+        }
+      }
+    }
+  }
+}

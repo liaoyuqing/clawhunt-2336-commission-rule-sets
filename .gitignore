@@ -1,0 +1,12 @@
+.local/
+*.sqlite3
+*.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+docs/screenshots/~*

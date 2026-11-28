@@ -1,0 +1,13 @@
+DELETE  /api/admin/commission/items/{item_id}                responses=200,422
+PATCH   /api/admin/commission/items/{item_id}                responses=200,422
+GET     /api/admin/commission/rule-sets                      responses=200,422
+POST    /api/admin/commission/rule-sets                      responses=201,422
+GET     /api/admin/commission/rule-sets/{rule_set_id}/versions responses=200,422
+POST    /api/admin/commission/rule-sets/{rule_set_id}/versions responses=201,409,422
+DELETE  /api/admin/commission/versions/{version_id}          responses=200,422
+GET     /api/admin/commission/versions/{version_id}          responses=200,422
+POST    /api/admin/commission/versions/{version_id}/approve  responses=200,422
+POST    /api/admin/commission/versions/{version_id}/items    responses=201,409,422
+POST    /api/admin/commission/versions/{version_id}/items/reorder responses=200,422
+POST    /api/admin/commission/versions/{version_id}/submit   responses=200,422
+GET     /healthz                                             responses=200

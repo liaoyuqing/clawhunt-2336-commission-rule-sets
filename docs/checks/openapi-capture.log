@@ -1,0 +1,17 @@
+{'rule_set_id': 'd69ae8f4-ac85-404b-ac89-a1b1bfc2bf26', 'version_id': '90ac1066-26d1-4b4e-88ed-ad111e79af08', 'created': True}
+operations: 13
+  docs page | openapi-docs.png | 524809 bytes
+  openapi.json | openapi-json.png | 791688 bytes
+  operation | GET /api/admin/commission/rule-sets | List commission rule sets | responses=200,422
+  operation | POST /api/admin/commission/rule-sets | Create a rule set (group-wide or for one site) | responses=201,422
+  operation | GET /api/admin/commission/rule-sets/{rule_set_id}/versions | List the versions of one rule set | responses=200,422
+  operation | POST /api/admin/commission/rule-sets/{rule_set_id}/versions | Open a new draft version (optionally copying another version) | responses=201,409,422
+  operation | GET /api/admin/commission/versions/{version_id} | Version detail with all rule rows | responses=200,422
+  operation | DELETE /api/admin/commission/versions/{version_id} | (aux) discard a draft version | responses=200,422
+  operation | POST /api/admin/commission/versions/{version_id}/items | Append a rule row to a draft version | responses=201,409,422
+  operation | PATCH /api/admin/commission/items/{item_id} | Update one rule row of a draft version | responses=200,422
+  operation | DELETE /api/admin/commission/items/{item_id} | Soft delete one rule row of a draft version | responses=200,422
+  operation | POST /api/admin/commission/versions/{version_id}/items/reorder | Rewrite the priority of several rule rows in one call | responses=200,422
+  operation | POST /api/admin/commission/versions/{version_id}/submit | (aux) draft -> pending_approval | responses=200,422
+  operation | POST /api/admin/commission/versions/{version_id}/approve | (aux) pending_approval -> active | responses=200,422
+  operation | GET /healthz | liveness probe | responses=200
